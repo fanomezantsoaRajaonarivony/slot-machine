@@ -1,73 +1,70 @@
-# React + TypeScript + Vite
+🎰 Machine à Sous - Explication Simple
+🎯 Qu'est-ce que c'est ?
+C'est une machine à sous virtuelle avec 5 rouleaux et 3 lignes où tu peux gagner de l'argent en faisant tourner les symboles.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎮 Comment ça marche ?
+Le Jeu Principal
+Tu commences avec 100€
+Chaque tour coûte 1€
+Tu cliques sur le bouton "SPIN" pour jouer
+Les symboles tombent et si tu as les bons symboles alignés, tu gagnes !
+Les Symboles 🎨
+H1, H2, H3 : Symboles spéciaux (rouge, bleu, vert) - VALENT BEAUCOUP !
+L1, L2, L3 : Symboles normaux (gris) - valent moins
+W : Symbole "Wild" (doré) - le plus chanceux !
+Comment Gagner 💰
+Tu gagnes quand tu as 3, 4 ou 5 symboles identiques sur une ligne :
 
-Currently, two official plugins are available:
+Ligne du milieu (horizontale)
+Ligne du haut
+Ligne du bas
+Et même en diagonale !
+🛠️ Les Technologies Magiques
+React 🎯
+C'est comme le cerveau du jeu qui décide :
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Combien d'argent tu as
+Quand tu peux jouer
+Ce qui s'affiche à l'écran
+PixiJS ✨
+C'est l'artiste qui dessine tout :
 
-## React Compiler
+Les couleurs des symboles
+Les animations quand ça tourne
+Les effets brillants quand tu gagnes
+TypeScript 📝
+C'est comme un professeur qui vérifie que tout est parfait :
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Empêche les erreurs
+Rend le code plus sûr
+Aide les développeurs à ne pas se tromper
+Vite 🚀
+C'est la voiture de course qui fait que :
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Le jeu démarre super vite
+Les changements apparaissent immédiatement
+C'est très fluide
+🎨 Les Animations Spéciales
+Quand tu joues :
+Les symboles tombent du haut avec un effet de cascade
+Chaque colonne attend un peu avant de tomber (effet vague)
+Les anciens symboles disparaissent en fondu
+Quand tu gagnes :
+Les symboles gagnants brillent en doré ✨
+Un message "WIN X.XX EUR" apparaît
+Des effets spéciaux brillants !
+🧠 Pourquoi ces technologies ?
+React : Parce que c'est parfait pour les jeux interactifs
+Gère facilement l'argent et les boutons
+Met à jour l'écran automatiquement
+Très populaire et facile à comprendre
+PixiJS : Parce que c'est le roi des animations web
+Beaucoup plus rapide que les dessins normaux
+Peut gérer des milliers d'animations en même temps
+Crée des effets visuels superbes
+TypeScript : Pour éviter les bugs
+Comme un filet de sécurité qui attrape les erreurs
+Rend le code plus facile à lire et à modifier
+Les grands jeux l'utilisent tous
+🎯 Le But du Jeu
+C'est une simulation pour montrer comment fonctionnent les vraies machines à sous, mais sans risque de perdre de vrai argent ! Parfait pour comprendre les mécanismes des jeux de casino.
